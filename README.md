@@ -1,5 +1,7 @@
 # capstone-report-auditor
 
+**English** | [Türkçe](README.tr.md)
+
 A [Claude Code](https://claude.com/claude-code) skill that reviews graduation project, capstone, thesis and technical reports in computer science, computer engineering, software engineering and IT.
 
 It works through a fixed review process instead of giving general comments, and it is strict about evidence: every finding names a location, explains why it matters and says what to do next.
@@ -26,13 +28,18 @@ Then start a new Claude Code session.
 
 ## Use
 
-Give Claude the report, and the university guideline if you have one:
+Give Claude two files:
+
+1. **Your report**, as a Word or PDF file. If you write in Google Docs, the easiest way is to download it as Word or PDF first.
+2. **Your university's guideline**, template or rubric. This is optional. Without it, the report is reviewed against general academic practice, and the review says so.
+
+You can also add source code, test results or an API definition. The skill can then compare the report with them.
 
 ```text
 Review my graduation project report. The guideline is in guideline.pdf.
 ```
 
-To limit the scope:
+The skill reviews first and changes nothing. If you then ask for corrections, it works on a copy. To limit the scope:
 
 ```text
 Check only the references in my thesis.
@@ -52,12 +59,6 @@ Check only the references in my thesis.
 | `SKILL.md` | The review process, severity levels and finding format |
 | `references/` | Checklists for each topic, read only when the report needs them |
 | `templates/` | Templates for the review report and the correction log |
-
-## Türkçe
-
-Bitirme projesi, tez ve teknik raporları inceleyen bir Claude Code skill'i. Raporu üniversitenin kılavuzuna göre kontrol eder; gereksinimler, diyagramlar, veritabanı, API ve testler arasındaki çelişkileri bulur ve sorunları önem sırasına göre listeler. Düzeltmeleri yalnızca siz isterseniz, bir kopya üzerinde yapar.
-
-Kurmak için yukarıdaki `git clone` komutunu çalıştırın, yeni bir Claude Code oturumu açın ve "bitirme raporumu incele" yazın. Bulguları raporunuza uygulamadan önce kendiniz de kontrol edin.
 
 ## License
 
